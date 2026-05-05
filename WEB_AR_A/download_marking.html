@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Download Marking AR - Mistir Bakery</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body {
+        overflow-y: auto; /* Allow scrolling for this page */
+        padding: 40px 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .container {
+        max-width: 1000px;
+        width: 100%;
+        padding: 30px;
+        margin-top: 60px;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+      }
+      .header {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+      .header h1 {
+        font-size: 32px;
+        margin-bottom: 10px;
+        color: var(--gold-light);
+      }
+      .header p {
+        font-size: 16px;
+        color: rgba(255, 255, 255, 0.8);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+      }
+      .card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        gap: 15px;
+        transition: transform 0.3s;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+      }
+      .card img {
+        width: 100%;
+        aspect-ratio: 1;
+        object-fit: cover;
+        border-radius: 10px;
+        border: 2px solid rgba(255, 255, 255, 0.2);
+      }
+      .card h3 {
+        font-size: 18px;
+        text-align: center;
+      }
+      .btn-download {
+        background: linear-gradient(135deg, #fff2c8, #f5d171);
+        color: #523000;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 20px;
+        font-family: var(--font-main);
+        font-weight: 600;
+        text-decoration: none;
+        display: inline-block;
+        transition: all 0.2s;
+        cursor: pointer;
+      }
+      .btn-download:hover {
+        box-shadow: 0 0 15px rgba(245, 209, 113, 0.6);
+        transform: scale(1.05);
+      }
+      .back-btn {
+        position: fixed;
+        top: 20px;
+        left: 20px;
+        z-index: 100;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bg-gradient"></div>
+    <div class="particles">
+      <!-- Particles to match main theme -->
+      <div class="particle p1"></div>
+      <div class="particle p2"></div>
+      <div class="particle p3"></div>
+    </div>
+
+    <a href="index.htm" class="btn-glow back-btn">⬅ Kembali</a>
+
+    <div class="container glass-morphism">
+      <div class="header">
+        <h1>Download AR Marking / Target</h1>
+        <p>
+          Silakan download dan cetak (atau buka di layar lain) gambar marking
+          berikut untuk dipindai menggunakan kamera AR untuk melihat kue.
+        </p>
+      </div>
+
+      <div class="grid">
+        <div class="card glass-morphism-dark">
+          <img
+            src="./download_marking/bluberrycake.png"
+            alt="Blueberry Cake Marker"
+          />
+          <h3>Blueberry Strawberry</h3>
+          <a
+            href="./download_marking/bluberrycake.png"
+            download="marker_blueberry.png"
+            class="btn-download"
+            >⬇ Download</a
+          >
+        </div>
+
+        <div class="card glass-morphism-dark">
+          <img
+            src="./download_marking/mouscake.png"
+            alt="Pistachio Mousse Marker"
+          />
+          <h3>Pistachio Mousse</h3>
+          <a
+            href="./download_marking/mouscake.png"
+            download="marker_pistachio.png"
+            class="btn-download"
+            >⬇ Download</a
+          >
+        </div>
+
+        <div class="card glass-morphism-dark">
+          <img
+            src="./download_marking/rasberry_cake.png"
+            alt="Raspberry Cake Marker"
+          />
+          <h3>Raspberry Cake</h3>
+          <a
+            href="./download_marking/rasberry_cake.png"
+            download="marker_raspberry.png"
+            class="btn-download"
+            >⬇ Download</a
+          >
+        </div>
+
+        <div class="card glass-morphism-dark">
+          <img
+            src="./download_marking/sakura_cakeroll.png"
+            alt="Sakura Cake Roll Marker"
+          />
+          <h3>Sakura Cake Roll</h3>
+          <a
+            href="./download_marking/sakura_cakeroll.png"
+            download="marker_sakura.png"
+            class="btn-download"
+            >⬇ Download</a
+          >
+        </div>
+
+        <div class="card glass-morphism-dark">
+          <img
+            src="./download_marking/vanillastrowberry_cake.png"
+            alt="Vanilla Strawberry Marker"
+          />
+          <h3>Vanilla Strawberry</h3>
+          <a
+            href="./download_marking/vanillastrowberry_cake.png"
+            download="marker_vanilla_strawberry.png"
+            class="btn-download"
+            >⬇ Download</a
+          >
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
